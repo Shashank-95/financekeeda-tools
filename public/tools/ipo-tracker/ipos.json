@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "ipos": [
   {
    "name": "Monomark Engineering (India)",
@@ -217,45 +217,6 @@
    "doc": "https://www.sebi.gov.in/filings/public-issues/oct-2026/srit-india-limited-prospectus_104852.html",
    "filed": "2026-09-23",
    "price": 130.0
-  },
-  {
-   "name": "Acevector",
-   "kind": "Mainboard",
-   "open": "2026-09-25",
-   "close": "2026-09-29",
-   "stage": "final",
-   "doc": "https://www.sebi.gov.in/filings/public-issues/sep-2026/acevector-limited-prospectus_104868.html",
-   "filed": "2026-09-21",
-   "price": 32.0
-  },
-  {
-   "name": "German Green Steel and Power",
-   "kind": "Mainboard",
-   "open": "2026-09-25",
-   "close": "2026-09-29",
-   "stage": "final",
-   "doc": "https://www.sebi.gov.in/filings/public-issues/sep-2026/german-green-steel-and-power-limited-prospectus_104824.html",
-   "filed": "2026-09-21",
-   "price": 139.0
-  },
-  {
-   "name": "Orient Cables (India)",
-   "kind": "Mainboard",
-   "open": "2026-09-25",
-   "close": "2026-09-29",
-   "stage": "rhp",
-   "doc": "https://www.sebi.gov.in/filings/public-issues/sep-2026/orient-cables-india-limited-rhp_104663.html",
-   "filed": "2026-09-21"
-  },
-  {
-   "name": "Runwal Enterprises",
-   "kind": "Mainboard",
-   "open": "2026-09-25",
-   "close": "2026-09-29",
-   "stage": "final",
-   "doc": "https://www.sebi.gov.in/filings/public-issues/oct-2026/runwal-enterprises-limited-prospectus_104856.html",
-   "filed": "2026-09-24",
-   "price": 305.0
   }
  ]
 }
