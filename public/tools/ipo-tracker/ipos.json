@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "ipos": [
+  {
+   "name": "Mehta Hitech Industries",
+   "kind": "Mainboard",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
+   "filed": "2026-12-01"
+  },
+  {
+   "name": "Gujarat Victory Forgings",
+   "kind": "Mainboard",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
+   "filed": "2026-12-02"
+  },
   {
    "name": "TMC Transformers (india)",
    "kind": "Mainboard",
@@ -60,9 +78,10 @@
    "kind": "Mainboard",
    "open": "2026-11-26",
    "close": "2026-11-30",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/nov-2026/foodlink-fandb-holdings-india-limited-rhp_105865.html",
-   "filed": "2026-11-19"
+   "filed": "2026-11-19",
+   "price": 191.0
   },
   {
    "name": "Mahanadi Coalfields",
