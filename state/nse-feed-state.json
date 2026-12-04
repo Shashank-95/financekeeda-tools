@@ -32,14 +32,6 @@
    "tries": 1,
    "type": "ADV"
   },
-  "https://nsearchives.nseindia.com/corporate/ADV_INE2IXO01012_03NOV2026.pdf": {
-   "done": true,
-   "first": "2026-11-03",
-   "name": "M. K. Sons Fine Jewels",
-   "result": "2026-10-28 -> 2026-10-30",
-   "tries": 1,
-   "type": "ADV"
-  },
   "https://nsearchives.nseindia.com/corporate/AD_IPO_7819_30092026192415.zip": {
    "done": true,
    "first": "2026-11-05",
@@ -60,14 +52,6 @@
    "done": true,
    "first": "2026-11-05",
    "name": "Sabari Construction…",
-   "result": "draft, no dates",
-   "tries": 0,
-   "type": "DP_DRHP"
-  },
-  "https://nsearchives.nseindia.com/corporate/AD_IPO_7976_03112026230716.zip": {
-   "done": true,
-   "first": "2026-11-03",
-   "name": "Sitaram Denims India",
    "result": "draft, no dates",
    "tries": 0,
    "type": "DP_DRHP"
@@ -160,14 +144,6 @@
    "tries": 1,
    "type": "PROSP"
   },
-  "https://nsearchives.nseindia.com/corporate/FP_INE2IXO01012_02NOV2026.pdf": {
-   "done": true,
-   "first": "2026-11-03",
-   "name": "M. K. Sons Fine Jewels",
-   "result": "2026-10-28 -> 2026-10-30 Rs 162",
-   "tries": 1,
-   "type": "PROSP"
-  },
   "https://nsearchives.nseindia.com/corporate/Final_DRHP_Datasoft.zip": {
    "done": true,
    "first": "2026-11-12",
@@ -180,14 +156,6 @@
    "done": true,
    "first": "2026-11-20",
    "name": "Nlc India Renewables",
-   "result": "draft, no dates",
-   "tries": 0,
-   "type": "DP_DRHP"
-  },
-  "https://nsearchives.nseindia.com/corporate/Registration_03112026222550_SDIL_DRHP.pdf": {
-   "done": true,
-   "first": "2026-11-03",
-   "name": "Sitaram Denims India",
    "result": "draft, no dates",
    "tries": 0,
    "type": "DP_DRHP"
