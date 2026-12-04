@@ -144,6 +144,14 @@
    "tries": 1,
    "type": "PROSP"
   },
+  "https://nsearchives.nseindia.com/corporate/FP_INE1DHT01017_04DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-04",
+   "name": "Matangi Rubber",
+   "result": "2026-12-01 -> 2026-12-03 Rs 172",
+   "tries": 1,
+   "type": "PROSP"
+  },
   "https://nsearchives.nseindia.com/corporate/Final_DRHP_Datasoft.zip": {
    "done": true,
    "first": "2026-11-12",

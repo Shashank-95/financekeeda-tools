@@ -69,9 +69,10 @@
    "kind": "Mainboard",
    "open": "2026-12-01",
    "close": "2026-12-03",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/nov-2026/matangi-rubber-limited-rhp_105931.html",
-   "filed": "2026-11-20"
+   "filed": "2026-11-20",
+   "price": 172.0
   },
   {
    "name": "Foodlink F&B Holdings India",
