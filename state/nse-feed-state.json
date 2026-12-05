@@ -16,14 +16,6 @@
    "tries": 1,
    "type": "ADV"
   },
-  "https://nsearchives.nseindia.com/corporate/ADV_INE0XFY01011_04NOV2026.pdf": {
-   "done": true,
-   "first": "2026-11-04",
-   "name": "Bombay Coated and Special…",
-   "result": "no plausible dates",
-   "tries": 1,
-   "type": "ADV"
-  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE101P01016_25NOV2026.pdf": {
    "done": true,
    "first": "2026-11-25",
@@ -52,14 +44,6 @@
    "done": true,
    "first": "2026-11-05",
    "name": "Sabari Construction…",
-   "result": "draft, no dates",
-   "tries": 0,
-   "type": "DP_DRHP"
-  },
-  "https://nsearchives.nseindia.com/corporate/AD_IPO_7977_04112026053912.zip": {
-   "done": true,
-   "first": "2026-11-04",
-   "name": "Sahanaratnabh",
    "result": "draft, no dates",
    "tries": 0,
    "type": "DP_DRHP"
@@ -125,14 +109,6 @@
    "first": "2026-12-03",
    "name": "Foodlink F&B Holdings…",
    "result": "2026-11-26 -> 2026-11-30 Rs 191",
-   "tries": 1,
-   "type": "PROSP"
-  },
-  "https://nsearchives.nseindia.com/corporate/FP_INE0XFY01011_04NOV2026.pdf": {
-   "done": true,
-   "first": "2026-11-04",
-   "name": "Bombay Coated and Special…",
-   "result": "2026-10-29 -> 2026-11-02 Rs 82",
    "tries": 1,
    "type": "PROSP"
   },
