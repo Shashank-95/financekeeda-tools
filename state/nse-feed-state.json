@@ -48,6 +48,14 @@
    "tries": 0,
    "type": "DP_DRHP"
   },
+  "https://nsearchives.nseindia.com/corporate/AD_IPO_7977_04112026053912.zip": {
+   "done": true,
+   "first": "2026-12-05",
+   "name": "Sahanaratnabh",
+   "result": "draft, no dates",
+   "tries": 0,
+   "type": "DP_DRHP"
+  },
   "https://nsearchives.nseindia.com/corporate/AD_IPO_7990_07112026090107.zip": {
    "done": true,
    "first": "2026-11-07",
