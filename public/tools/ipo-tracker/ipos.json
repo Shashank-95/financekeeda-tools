@@ -2,6 +2,24 @@
  "updated": "2026-12-07",
  "ipos": [
   {
+   "name": "Atomberg Technologies",
+   "kind": "Mainboard",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
+   "filed": "2026-12-07"
+  },
+  {
+   "name": "Oravel Stays",
+   "kind": "Mainboard",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html",
+   "filed": "2026-12-06"
+  },
+  {
    "name": "Mehta Hitech Industries",
    "kind": "Mainboard",
    "open": "2026-12-08",
@@ -60,9 +78,10 @@
    "kind": "Mainboard",
    "open": "2026-12-02",
    "close": "2026-12-04",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html",
-   "filed": "2026-11-29"
+   "filed": "2026-11-29",
+   "price": 111.0
   },
   {
    "name": "Matangi Rubber",
