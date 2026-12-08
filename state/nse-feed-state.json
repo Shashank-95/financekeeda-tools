@@ -24,11 +24,27 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE1CDT01026_08DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-08",
+   "name": "Swara Baby Products",
+   "result": "2026-12-02 -> 2026-12-04",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE1DHT01017_07DEC2026.pdf": {
    "done": true,
    "first": "2026-12-08",
    "name": "Matangi Rubber",
    "result": "2026-12-01 -> 2026-12-03",
+   "tries": 1,
+   "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE1WHW01011_08DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-08",
+   "name": "Monomark Engineering (India)",
+   "result": "2026-12-02 -> 2026-12-04",
    "tries": 1,
    "type": "ADV"
   },
@@ -141,6 +157,14 @@
    "first": "2026-12-08",
    "name": "Monomark Engineering (India)",
    "result": "2026-12-02 -> 2026-12-04 Rs 65",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE302V01026_08DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-08",
+   "name": "Encube Ethicals",
+   "result": "2026-12-03 -> 2026-12-07 Rs 657",
    "tries": 1,
    "type": "PROSP"
   },
