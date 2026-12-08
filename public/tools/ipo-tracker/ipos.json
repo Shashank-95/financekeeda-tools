@@ -20,6 +20,15 @@
    "filed": "2026-12-06"
   },
   {
+   "name": "Social Worth Technologies",
+   "kind": "Mainboard",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html",
+   "filed": "2026-12-08"
+  },
+  {
    "name": "Mehta Hitech Industries",
    "kind": "Mainboard",
    "open": "2026-12-08",
@@ -60,9 +69,10 @@
    "kind": "Mainboard",
    "open": "2026-12-03",
    "close": "2026-12-07",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
-   "filed": "2026-11-28"
+   "filed": "2026-11-28",
+   "price": 657.0
   },
   {
    "name": "Monomark Engineering (India)",
