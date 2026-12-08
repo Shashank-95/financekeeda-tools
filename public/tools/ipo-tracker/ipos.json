@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "ipos": [
   {
    "name": "Atomberg Technologies",
@@ -69,9 +69,10 @@
    "kind": "Mainboard",
    "open": "2026-12-02",
    "close": "2026-12-04",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/nov-2026/monomark-engineering-india-limited-rhp_105932.html",
-   "filed": "2026-11-23"
+   "filed": "2026-11-23",
+   "price": 65.0
   },
   {
    "name": "Swara Baby Products",

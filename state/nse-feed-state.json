@@ -24,6 +24,14 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE1DHT01017_07DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-08",
+   "name": "Matangi Rubber",
+   "result": "2026-12-01 -> 2026-12-03",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/AD_IPO_7823_30092026221513.zip": {
    "done": true,
    "first": "2026-11-08",
@@ -44,22 +52,6 @@
    "done": true,
    "first": "2026-12-05",
    "name": "Sahanaratnabh",
-   "result": "draft, no dates",
-   "tries": 0,
-   "type": "DP_DRHP"
-  },
-  "https://nsearchives.nseindia.com/corporate/AD_IPO_7990_07112026090107.zip": {
-   "done": true,
-   "first": "2026-11-07",
-   "name": "Il Jin Electronics (India)",
-   "result": "draft, no dates",
-   "tries": 0,
-   "type": "DP_DRHP"
-  },
-  "https://nsearchives.nseindia.com/corporate/AD_IPO_7991_07112026140313.zip": {
-   "done": true,
-   "first": "2026-11-07",
-   "name": "Hindustan Coca Cola Holdings",
    "result": "draft, no dates",
    "tries": 0,
    "type": "DP_DRHP"
@@ -128,11 +120,27 @@
    "tries": 1,
    "type": "PROSP"
   },
+  "https://nsearchives.nseindia.com/corporate/FP_INE1CDT01026_07DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-08",
+   "name": "Swara Baby Products",
+   "result": "2026-12-02 -> 2026-12-04 Rs 111",
+   "tries": 1,
+   "type": "PROSP"
+  },
   "https://nsearchives.nseindia.com/corporate/FP_INE1DHT01017_04DEC2026.pdf": {
    "done": true,
    "first": "2026-12-04",
    "name": "Matangi Rubber",
    "result": "2026-12-01 -> 2026-12-03 Rs 172",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE1WHW01011_07DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-08",
+   "name": "Monomark Engineering (India)",
+   "result": "2026-12-02 -> 2026-12-04 Rs 65",
    "tries": 1,
    "type": "PROSP"
   },
