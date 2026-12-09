@@ -48,14 +48,6 @@
    "tries": 1,
    "type": "ADV"
   },
-  "https://nsearchives.nseindia.com/corporate/AD_IPO_7823_30092026221513.zip": {
-   "done": true,
-   "first": "2026-11-08",
-   "name": "Kasliwal Projects",
-   "result": "draft, no dates",
-   "tries": 0,
-   "type": "DP_DRHP"
-  },
   "https://nsearchives.nseindia.com/corporate/AD_IPO_7833_30092026225803.zip": {
    "done": true,
    "first": "2026-12-06",
@@ -100,14 +92,6 @@
    "done": true,
    "first": "2026-12-07",
    "name": "Doit Industries",
-   "result": "draft, no dates",
-   "tries": 0,
-   "type": "DP_DRHP"
-  },
-  "https://nsearchives.nseindia.com/corporate/Blueocean_DRHP_DAP.zip": {
-   "done": true,
-   "first": "2026-11-08",
-   "name": "Blueocean Ecotech",
    "result": "draft, no dates",
    "tries": 0,
    "type": "DP_DRHP"
