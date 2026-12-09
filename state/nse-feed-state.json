@@ -48,6 +48,22 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE302V01026_09DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-09",
+   "name": "Encube Ethicals",
+   "result": "2026-12-03 -> 2026-12-07",
+   "tries": 1,
+   "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/AD_IPO_7823_30092026221513.zip": {
+   "done": true,
+   "first": "2026-12-09",
+   "name": "Kasliwal Projects",
+   "result": "draft, no dates",
+   "tries": 0,
+   "type": "DP_DRHP"
+  },
   "https://nsearchives.nseindia.com/corporate/AD_IPO_7833_30092026225803.zip": {
    "done": true,
    "first": "2026-12-06",
@@ -104,6 +120,22 @@
    "tries": 1,
    "type": "PROSP"
   },
+  "https://nsearchives.nseindia.com/corporate/FP_INE05GT01023_09DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-09",
+   "name": "Integris Medtech",
+   "result": "2026-12-04 -> 2026-12-08 Rs 473",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE077301021_09DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-09",
+   "name": "Travelstack Tech",
+   "result": "2026-12-04 -> 2026-12-08 Rs 175",
+   "tries": 1,
+   "type": "PROSP"
+  },
   "https://nsearchives.nseindia.com/corporate/FP_INE0PJD01021_02DEC2026.pdf": {
    "done": true,
    "first": "2026-12-03",
@@ -133,6 +165,14 @@
    "first": "2026-12-04",
    "name": "Matangi Rubber",
    "result": "2026-12-01 -> 2026-12-03 Rs 172",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE1EKW01013_09DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-09",
+   "name": "TMC Transformers (India)",
+   "result": "2026-12-04 -> 2026-12-08 Rs 642",
    "tries": 1,
    "type": "PROSP"
   },

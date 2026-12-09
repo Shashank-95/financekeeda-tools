@@ -51,18 +51,30 @@
    "kind": "Mainboard",
    "open": "2026-12-04",
    "close": "2026-12-08",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html",
-   "filed": "2026-11-30"
+   "filed": "2026-11-30",
+   "price": 642.0
   },
   {
    "name": "Travelstack Tech",
    "kind": "Mainboard",
    "open": "2026-12-04",
    "close": "2026-12-08",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
-   "filed": "2026-11-30"
+   "filed": "2026-11-30",
+   "price": 175.0
+  },
+  {
+   "name": "Integris Medtech",
+   "kind": "Mainboard",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "stage": "final",
+   "doc": "https://nsearchives.nseindia.com/corporate/FP_INE05GT01023_09DEC2026.pdf",
+   "filed": "2026-12-09",
+   "price": 473.0
   },
   {
    "name": "Encube Ethicals",
