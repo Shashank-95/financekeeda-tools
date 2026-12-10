@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "ipos": [
   {
    "name": "Atomberg Technologies",
@@ -42,9 +42,10 @@
    "kind": "Mainboard",
    "open": "2026-12-07",
    "close": "2026-12-09",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
-   "filed": "2026-12-02"
+   "filed": "2026-12-02",
+   "price": 152.0
   },
   {
    "name": "TMC Transformers (india)",
