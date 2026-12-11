@@ -72,6 +72,14 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE2CH301028_11DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-11",
+   "name": "Gujarat Victory Forgings",
+   "result": "2026-12-07 -> 2026-12-09",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE302V01026_09DEC2026.pdf": {
    "done": true,
    "first": "2026-12-09",
@@ -79,6 +87,14 @@
    "result": "2026-12-03 -> 2026-12-07",
    "tries": 1,
    "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/AD_IPO_7823_11122026155026.zip": {
+   "done": true,
+   "first": "2026-12-11",
+   "name": "Kasliwal Projects",
+   "result": "draft, no dates",
+   "tries": 0,
+   "type": "DP_DRHP"
   },
   "https://nsearchives.nseindia.com/corporate/AD_IPO_7823_30092026221513.zip": {
    "done": true,
@@ -200,6 +216,14 @@
    "tries": 1,
    "type": "PROSP"
   },
+  "https://nsearchives.nseindia.com/corporate/FP_INE1V5E01021_11DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-11",
+   "name": "Milestone Gears",
+   "result": "2026-12-08 -> 2026-12-10 Rs 222",
+   "tries": 1,
+   "type": "PROSP"
+  },
   "https://nsearchives.nseindia.com/corporate/FP_INE1WHW01011_07DEC2026.pdf": {
    "done": true,
    "first": "2026-12-08",
@@ -236,6 +260,14 @@
    "done": true,
    "first": "2026-11-20",
    "name": "Nlc India Renewables",
+   "result": "draft, no dates",
+   "tries": 0,
+   "type": "DP_DRHP"
+  },
+  "https://nsearchives.nseindia.com/corporate/NaviDRHP.zip": {
+   "done": true,
+   "first": "2026-12-11",
+   "name": "Navi Technologies",
    "result": "draft, no dates",
    "tries": 0,
    "type": "DP_DRHP"

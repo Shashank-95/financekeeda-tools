@@ -2,6 +2,33 @@
  "updated": "2026-12-11",
  "ipos": [
   {
+   "name": "APPL Containers",
+   "kind": "Mainboard",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
+   "filed": "2026-12-11"
+  },
+  {
+   "name": "Sillverton Industries",
+   "kind": "Mainboard",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html",
+   "filed": "2026-12-11"
+  },
+  {
+   "name": "Svatantra Microfin",
+   "kind": "Mainboard",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
+   "filed": "2026-12-11"
+  },
+  {
    "name": "Atomberg Technologies",
    "kind": "Mainboard",
    "open": "2026-12-11",
@@ -29,6 +56,15 @@
    "filed": "2026-12-08"
   },
   {
+   "name": "Veritas Finance",
+   "kind": "Mainboard",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/veritas-finance-limited-rhp_106210.html",
+   "filed": "2026-12-11"
+  },
+  {
    "name": "Mehta Hitech Industries",
    "kind": "Mainboard",
    "open": "2026-12-08",
@@ -36,6 +72,16 @@
    "stage": "rhp",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
    "filed": "2026-12-01"
+  },
+  {
+   "name": "Milestone Gears",
+   "kind": "Mainboard",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "stage": "final",
+   "doc": "https://nsearchives.nseindia.com/corporate/FP_INE1V5E01021_11DEC2026.pdf",
+   "filed": "2026-12-11",
+   "price": 222.0
   },
   {
    "name": "Gujarat Victory Forgings",
