@@ -8,6 +8,22 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE05GT01023_10DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-11",
+   "name": "Integris Medtech",
+   "result": "2026-12-04 -> 2026-12-08",
+   "tries": 1,
+   "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE077301021_10DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-11",
+   "name": "Travelstack Tech",
+   "result": "2026-12-04 -> 2026-12-08",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE0PJD01021_02DEC2026.pdf": {
    "done": true,
    "first": "2026-12-03",
@@ -37,6 +53,14 @@
    "first": "2026-12-08",
    "name": "Matangi Rubber",
    "result": "2026-12-01 -> 2026-12-03",
+   "tries": 1,
+   "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE1EKW01013_10DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-11",
+   "name": "TMC Transformers (India)",
+   "result": "2026-12-04 -> 2026-12-08",
    "tries": 1,
    "type": "ADV"
   },
@@ -181,6 +205,14 @@
    "first": "2026-12-08",
    "name": "Monomark Engineering (India)",
    "result": "2026-12-02 -> 2026-12-04 Rs 65",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE2CH301028_10DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-11",
+   "name": "Gujarat Victory Forgings",
+   "result": "2026-12-07 -> 2026-12-09 Rs 152",
    "tries": 1,
    "type": "PROSP"
   },
