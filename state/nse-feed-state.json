@@ -216,6 +216,14 @@
    "tries": 1,
    "type": "PROSP"
   },
+  "https://nsearchives.nseindia.com/corporate/FP_INE1FZX01016_14DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-14",
+   "name": "Mehta Hitech Industries",
+   "result": "2026-12-08 -> 2026-12-10 Rs 240",
+   "tries": 1,
+   "type": "PROSP"
+  },
   "https://nsearchives.nseindia.com/corporate/FP_INE1V5E01021_11DEC2026.pdf": {
    "done": true,
    "first": "2026-12-11",
@@ -268,6 +276,14 @@
    "done": true,
    "first": "2026-12-11",
    "name": "Navi Technologies",
+   "result": "draft, no dates",
+   "tries": 0,
+   "type": "DP_DRHP"
+  },
+  "https://nsearchives.nseindia.com/corporate/Registration_12122026002702_DRHP.pdf": {
+   "done": true,
+   "first": "2026-12-14",
+   "name": "Ask Food And Beverages",
    "result": "draft, no dates",
    "tries": 0,
    "type": "DP_DRHP"

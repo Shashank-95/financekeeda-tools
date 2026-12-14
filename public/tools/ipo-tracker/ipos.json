@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "ipos": [
   {
    "name": "APPL Containers",
@@ -9,6 +9,15 @@
    "stage": "rhp",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
    "filed": "2026-12-11"
+  },
+  {
+   "name": "Hotel Polo Towers",
+   "kind": "Mainboard",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/hotel-polo-towers-limited-rhp_106258.html",
+   "filed": "2026-12-14"
   },
   {
    "name": "Sillverton Industries",
@@ -69,9 +78,10 @@
    "kind": "Mainboard",
    "open": "2026-12-08",
    "close": "2026-12-10",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
-   "filed": "2026-12-01"
+   "filed": "2026-12-01",
+   "price": 240.0
   },
   {
    "name": "Milestone Gears",
