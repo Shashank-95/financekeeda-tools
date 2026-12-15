@@ -64,6 +64,22 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE1FZX01016_14DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-15",
+   "name": "Mehta Hitech Industries",
+   "result": "no plausible dates",
+   "tries": 1,
+   "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE1V5E01021_14DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-15",
+   "name": "Milestone Gears",
+   "result": "2026-12-08 -> 2026-12-10",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE1WHW01011_08DEC2026.pdf": {
    "done": true,
    "first": "2026-12-08",
@@ -148,6 +164,22 @@
    "done": true,
    "first": "2026-12-07",
    "name": "Doit Industries",
+   "result": "draft, no dates",
+   "tries": 0,
+   "type": "DP_DRHP"
+  },
+  "https://nsearchives.nseindia.com/corporate/AD_IPO_8112_14122026145121.zip": {
+   "done": true,
+   "first": "2026-12-15",
+   "name": "Ask Food And Beverages",
+   "result": "draft, no dates",
+   "tries": 0,
+   "type": "DP_DRHP"
+  },
+  "https://nsearchives.nseindia.com/corporate/AD_IPO_8123_15122026094542.zip": {
+   "done": true,
+   "first": "2026-12-15",
+   "name": "Prasaditya Arc",
    "result": "draft, no dates",
    "tries": 0,
    "type": "DP_DRHP"
@@ -253,6 +285,22 @@
    "first": "2026-12-08",
    "name": "Encube Ethicals",
    "result": "2026-12-03 -> 2026-12-07 Rs 657",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE448U01011_14DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-15",
+   "name": "Veritas Finance",
+   "result": "2026-12-09 -> 2026-12-11 Rs 351",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE732W01014_14DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-15",
+   "name": "Incred Holdings",
+   "result": "2026-12-09 -> 2026-12-11 Rs 130",
    "tries": 1,
    "type": "PROSP"
   },
