@@ -87,18 +87,20 @@
    "kind": "Mainboard",
    "open": "2026-12-11",
    "close": "2026-12-15",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
-   "filed": "2026-12-07"
+   "filed": "2026-12-07",
+   "price": 127.0
   },
   {
    "name": "Oravel Stays",
    "kind": "Mainboard",
    "open": "2026-12-11",
    "close": "2026-12-15",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html",
-   "filed": "2026-12-06"
+   "filed": "2026-12-06",
+   "price": 13.0
   },
   {
    "name": "Social Worth Technologies",

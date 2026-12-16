@@ -120,6 +120,14 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE563X01029_16DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-16",
+   "name": "Social Worth Technologies",
+   "result": "2026-12-10 -> 2026-12-14",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE732W01014_15DEC2026.pdf": {
    "done": true,
    "first": "2026-12-16",
@@ -232,6 +240,14 @@
    "tries": 1,
    "type": "PROSP"
   },
+  "https://nsearchives.nseindia.com/corporate/FP_INE0PF101013_16DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-16",
+   "name": "Atomberg Technologies",
+   "result": "2026-12-11 -> 2026-12-15 Rs 127",
+   "tries": 1,
+   "type": "PROSP"
+  },
   "https://nsearchives.nseindia.com/corporate/FP_INE0PJD01021_02DEC2026.pdf": {
    "done": true,
    "first": "2026-12-03",
@@ -325,6 +341,14 @@
    "first": "2026-12-15",
    "name": "Veritas Finance",
    "result": "2026-12-09 -> 2026-12-11 Rs 351",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE561T01021_16DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-16",
+   "name": "Oravel Stays",
+   "result": "2026-12-11 -> 2026-12-15 Rs 13",
    "tries": 1,
    "type": "PROSP"
   },
