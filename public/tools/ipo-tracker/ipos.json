@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "ipos": [
+  {
+   "name": "Anjali LabTech",
+   "kind": "Mainboard",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html",
+   "filed": "2026-12-15"
+  },
   {
    "name": "APPL Containers",
    "kind": "Mainboard",
@@ -78,9 +87,20 @@
    "kind": "Mainboard",
    "open": "2026-12-10",
    "close": "2026-12-14",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html",
-   "filed": "2026-12-08"
+   "filed": "2026-12-08",
+   "price": 179.0
+  },
+  {
+   "name": "Lalbaba Engineering",
+   "kind": "Mainboard",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "stage": "final",
+   "doc": "https://nsearchives.nseindia.com/corporate/FP_INE1EEP01028_15DEC2026.pdf",
+   "filed": "2026-12-15",
+   "price": 422.0
   },
   {
    "name": "Veritas Finance",
@@ -341,16 +361,6 @@
    "doc": "https://nsearchives.nseindia.com/corporate/FP_INE28SO01013_22OCT2026.pdf",
    "filed": "2026-10-22",
    "price": 586.0
-  },
-  {
-   "name": "Fusion CX",
-   "kind": "Mainboard",
-   "open": "2026-10-14",
-   "close": "2026-10-16",
-   "stage": "final",
-   "doc": "https://www.sebi.gov.in/filings/public-issues/oct-2026/fusion-cx-limited-rhp_105257.html",
-   "filed": "2026-10-09",
-   "price": 289.0
   }
  ]
 }

@@ -104,6 +104,22 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE448U01011_15DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-16",
+   "name": "Veritas Finance",
+   "result": "2026-12-09 -> 2026-12-11",
+   "tries": 1,
+   "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE732W01014_15DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-16",
+   "name": "InCred Holdings",
+   "result": "2026-12-09 -> 2026-12-11",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/AD_IPO_7823_11122026155026.zip": {
    "done": true,
    "first": "2026-12-11",
@@ -240,6 +256,14 @@
    "tries": 1,
    "type": "PROSP"
   },
+  "https://nsearchives.nseindia.com/corporate/FP_INE1EEP01028_15DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-16",
+   "name": "Lalbaba Engineering",
+   "result": "2026-12-10 -> 2026-12-14 Rs 422",
+   "tries": 1,
+   "type": "PROSP"
+  },
   "https://nsearchives.nseindia.com/corporate/FP_INE1EKW01013_09DEC2026.pdf": {
    "done": true,
    "first": "2026-12-09",
@@ -293,6 +317,14 @@
    "first": "2026-12-15",
    "name": "Veritas Finance",
    "result": "2026-12-09 -> 2026-12-11 Rs 351",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE563X01029_15DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-16",
+   "name": "Social Worth Technologies",
+   "result": "2026-12-10 -> 2026-12-14 Rs 179",
    "tries": 1,
    "type": "PROSP"
   },
