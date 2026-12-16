@@ -2,6 +2,24 @@
  "updated": "2026-12-16",
  "ipos": [
   {
+   "name": "Krishna Buildspace",
+   "kind": "Mainboard",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html",
+   "filed": "2026-12-16"
+  },
+  {
+   "name": "Supreet Chemicals",
+   "kind": "Mainboard",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
+   "filed": "2026-12-16"
+  },
+  {
    "name": "Anjali LabTech",
    "kind": "Mainboard",
    "open": "2026-12-18",

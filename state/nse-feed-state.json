@@ -56,6 +56,14 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE1EEP01028_16DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-16",
+   "name": "Lalbaba Engineering",
+   "result": "2026-12-10 -> 2026-12-14",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE1EKW01013_10DEC2026.pdf": {
    "done": true,
    "first": "2026-12-11",
