@@ -168,14 +168,6 @@
    "tries": 0,
    "type": "DP_DRHP"
   },
-  "https://nsearchives.nseindia.com/corporate/AD_IPO_7996_16112026204154.zip": {
-   "done": true,
-   "first": "2026-11-16",
-   "name": "Meganet Technologies Global",
-   "result": "draft, no dates",
-   "tries": 0,
-   "type": "DP_DRHP"
-  },
   "https://nsearchives.nseindia.com/corporate/AD_IPO_8002_19112026124914.zip": {
    "done": true,
    "first": "2026-11-19",
