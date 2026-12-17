@@ -24,6 +24,14 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE0PF101013_17DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-17",
+   "name": "Atomberg Technologies",
+   "result": "2026-12-11 -> 2026-12-15",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE0PJD01021_02DEC2026.pdf": {
    "done": true,
    "first": "2026-12-03",
@@ -117,6 +125,14 @@
    "first": "2026-12-16",
    "name": "Veritas Finance",
    "result": "2026-12-09 -> 2026-12-11",
+   "tries": 1,
+   "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE561T01021_17DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-17",
+   "name": "Oravel Stays",
+   "result": "2026-12-11 -> 2026-12-15",
    "tries": 1,
    "type": "ADV"
   },
