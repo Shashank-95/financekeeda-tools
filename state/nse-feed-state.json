@@ -232,6 +232,14 @@
    "tries": 0,
    "type": "DP_DRHP"
   },
+  "https://nsearchives.nseindia.com/corporate/AD_IPO_8166_19122026070028.zip": {
+   "done": true,
+   "first": "2026-12-19",
+   "name": "Saffron Speciality Papers",
+   "result": "draft, no dates",
+   "tries": 0,
+   "type": "DP_DRHP"
+  },
   "https://nsearchives.nseindia.com/corporate/FP_INE03K401026_25NOV2026.pdf": {
    "done": true,
    "first": "2026-11-25",
