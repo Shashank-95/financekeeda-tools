@@ -184,14 +184,6 @@
    "tries": 0,
    "type": "DP_DRHP"
   },
-  "https://nsearchives.nseindia.com/corporate/AD_IPO_8002_19112026124914.zip": {
-   "done": true,
-   "first": "2026-11-19",
-   "name": "Nlc India Renewables",
-   "result": "draft, no dates",
-   "tries": 0,
-   "type": "DP_DRHP"
-  },
   "https://nsearchives.nseindia.com/corporate/AD_IPO_8042_02122026215412.zip": {
    "done": true,
    "first": "2026-12-03",
