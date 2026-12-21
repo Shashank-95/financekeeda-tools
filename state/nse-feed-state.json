@@ -232,6 +232,14 @@
    "tries": 0,
    "type": "DP_DRHP"
   },
+  "https://nsearchives.nseindia.com/corporate/FP_INE00MX01016_21DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-21",
+   "name": "Svatantra Microfin",
+   "result": "2026-12-16 -> 2026-12-18 Rs 110",
+   "tries": 1,
+   "type": "PROSP"
+  },
   "https://nsearchives.nseindia.com/corporate/FP_INE03K401026_25NOV2026.pdf": {
    "done": true,
    "first": "2026-11-25",
