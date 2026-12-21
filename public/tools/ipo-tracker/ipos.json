@@ -87,9 +87,10 @@
    "kind": "Mainboard",
    "open": "2026-12-16",
    "close": "2026-12-18",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html",
-   "filed": "2026-12-11"
+   "filed": "2026-12-11",
+   "price": 110.0
   },
   {
    "name": "Atomberg Technologies",
