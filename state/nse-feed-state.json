@@ -392,14 +392,6 @@
    "tries": 0,
    "type": "DP_DRHP"
   },
-  "https://nsearchives.nseindia.com/corporate/NIRL.zip": {
-   "done": true,
-   "first": "2026-11-20",
-   "name": "Nlc India Renewables",
-   "result": "draft, no dates",
-   "tries": 0,
-   "type": "DP_DRHP"
-  },
   "https://nsearchives.nseindia.com/corporate/NaviDRHP.zip": {
    "done": true,
    "first": "2026-12-11",
@@ -412,14 +404,6 @@
    "done": true,
    "first": "2026-12-14",
    "name": "Ask Food And Beverages",
-   "result": "draft, no dates",
-   "tries": 0,
-   "type": "DP_DRHP"
-  },
-  "https://nsearchives.nseindia.com/corporate/Sagar_UDRHP.zip": {
-   "done": true,
-   "first": "2026-11-20",
-   "name": "Sagar Defence Engineering",
    "result": "draft, no dates",
    "tries": 0,
    "type": "DP_DRHP"
