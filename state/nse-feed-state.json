@@ -1,5 +1,13 @@
 {
  "seen": {
+  "https://nsearchives.nseindia.com/corporate/ADV_INE00MX01016_22DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-22",
+   "name": "Svatantra Microfin",
+   "result": "2026-12-16 -> 2026-12-18",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE03K401026_26NOV2026.pdf": {
    "done": true,
    "first": "2026-11-26",
@@ -45,6 +53,14 @@
    "first": "2026-11-25",
    "name": "Crystal Crop Protection",
    "result": "2026-11-18 -> 2026-11-20",
+   "tries": 1,
+   "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE1C2101020_22DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-22",
+   "name": "Sillverton Industries",
+   "result": "2026-12-16 -> 2026-12-18",
    "tries": 1,
    "type": "ADV"
   },
@@ -357,6 +373,30 @@
    "first": "2026-12-11",
    "name": "Gujarat Victory Forgings",
    "result": "2026-12-07 -> 2026-12-09 Rs 152",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE2HMM01011_22DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-22",
+   "name": "Hotel Polo Towers",
+   "result": "2026-12-17 -> 2026-12-21 Rs 268",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE2J9C01014_22DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-22",
+   "name": "Ujin Pharma",
+   "result": "2026-12-17 -> 2026-12-21 Rs 153",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE2PJK01022_22DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-22",
+   "name": "Carlsberg India",
+   "result": "2026-12-17 -> 2026-12-21 Rs 425",
    "tries": 1,
    "type": "PROSP"
   },
