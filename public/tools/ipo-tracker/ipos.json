@@ -60,9 +60,10 @@
    "kind": "Mainboard",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/carlsberg-india-limited-rhp_106262.html",
-   "filed": "2026-12-14"
+   "filed": "2026-12-14",
+   "price": 425.0
   },
   {
    "name": "Ujin Pharma",
@@ -78,9 +79,10 @@
    "kind": "Mainboard",
    "open": "2026-12-16",
    "close": "2026-12-18",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html",
-   "filed": "2026-12-11"
+   "filed": "2026-12-11",
+   "price": 72.0
   },
   {
    "name": "Svatantra Microfin",
