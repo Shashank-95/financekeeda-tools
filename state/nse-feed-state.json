@@ -352,6 +352,14 @@
    "tries": 1,
    "type": "PROSP"
   },
+  "https://nsearchives.nseindia.com/corporate/FP_INE1HT701013_23DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-23",
+   "name": "APPL Containers",
+   "result": "2026-12-17 -> 2026-12-21 Rs 819",
+   "tries": 1,
+   "type": "PROSP"
+  },
   "https://nsearchives.nseindia.com/corporate/FP_INE1V5E01021_11DEC2026.pdf": {
    "done": true,
    "first": "2026-12-11",
