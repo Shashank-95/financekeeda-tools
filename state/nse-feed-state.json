@@ -104,6 +104,14 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE1HT701013_23DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-23",
+   "name": "APPL Containers",
+   "result": "2026-12-17 -> 2026-12-21",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE1V5E01021_14DEC2026.pdf": {
    "done": true,
    "first": "2026-12-15",
@@ -125,6 +133,30 @@
    "first": "2026-12-11",
    "name": "Gujarat Victory Forgings",
    "result": "2026-12-07 -> 2026-12-09",
+   "tries": 1,
+   "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE2HMM01011_23DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-23",
+   "name": "Hotel Polo Towers",
+   "result": "no plausible dates",
+   "tries": 1,
+   "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE2J9C01014_23DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-23",
+   "name": "Ujin Pharma",
+   "result": "2026-12-17 -> 2026-12-21",
+   "tries": 1,
+   "type": "ADV"
+  },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE2PJK01022_23DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-23",
+   "name": "Carlsberg India",
+   "result": "2026-12-17 -> 2026-12-21",
    "tries": 1,
    "type": "ADV"
   },
@@ -357,6 +389,14 @@
    "first": "2026-12-23",
    "name": "APPL Containers",
    "result": "2026-12-17 -> 2026-12-21 Rs 819",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE1L8901028_23DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-23",
+   "name": "Anjali Labtech",
+   "result": "2026-12-18 -> 2026-12-22 Rs 539",
    "tries": 1,
    "type": "PROSP"
   },
