@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "ipos": [
   {
    "name": "Oswal Cables",
@@ -344,26 +344,6 @@
    "doc": "https://nsearchives.nseindia.com/corporate/FP_INE528L01027_29OCT2026.pdf",
    "filed": "2026-10-29",
    "price": 1665.0
-  },
-  {
-   "name": "Jio Platforms",
-   "kind": "Mainboard",
-   "open": "2026-10-21",
-   "close": "2026-10-23",
-   "stage": "final",
-   "doc": "https://www.sebi.gov.in/filings/public-issues/oct-2026/jio-platforms-limited-rhp_105274.html",
-   "filed": "2026-10-15",
-   "price": 1119.0
-  },
-  {
-   "name": "Paras Healthcare",
-   "kind": "Mainboard",
-   "open": "2026-10-21",
-   "close": "2026-10-23",
-   "stage": "final",
-   "doc": "https://www.sebi.gov.in/filings/public-issues/oct-2026/paras-healthcare-limited-rhp_105284.html",
-   "filed": "2026-10-15",
-   "price": 693.0
   }
  ]
 }
