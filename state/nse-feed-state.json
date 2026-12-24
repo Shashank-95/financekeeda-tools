@@ -112,6 +112,14 @@
    "tries": 1,
    "type": "ADV"
   },
+  "https://nsearchives.nseindia.com/corporate/ADV_INE1L8901028_24DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-24",
+   "name": "Anjali LabTech",
+   "result": "2026-12-18 -> 2026-12-22",
+   "tries": 1,
+   "type": "ADV"
+  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE1V5E01021_14DEC2026.pdf": {
    "done": true,
    "first": "2026-12-15",
@@ -276,6 +284,14 @@
    "done": true,
    "first": "2026-12-19",
    "name": "Saffron Speciality Papers",
+   "result": "draft, no dates",
+   "tries": 0,
+   "type": "DP_DRHP"
+  },
+  "https://nsearchives.nseindia.com/corporate/AD_IPO_8209_24122026192743.zip": {
+   "done": true,
+   "first": "2026-12-24",
+   "name": "Quest Global",
    "result": "draft, no dates",
    "tries": 0,
    "type": "DP_DRHP"
