@@ -344,14 +344,6 @@
    "tries": 1,
    "type": "PROSP"
   },
-  "https://nsearchives.nseindia.com/corporate/FP_INE101P01016_23NOV2026.pdf": {
-   "done": true,
-   "first": "2026-11-24",
-   "name": "Crystal Crop Protection",
-   "result": "2026-11-18 -> 2026-11-20 Rs 272",
-   "tries": 1,
-   "type": "PROSP"
-  },
   "https://nsearchives.nseindia.com/corporate/FP_INE1C2101020_22DEC2026.pdf": {
    "done": true,
    "first": "2026-12-22",
