@@ -48,14 +48,6 @@
    "tries": 1,
    "type": "ADV"
   },
-  "https://nsearchives.nseindia.com/corporate/ADV_INE101P01016_25NOV2026.pdf": {
-   "done": true,
-   "first": "2026-11-25",
-   "name": "Crystal Crop Protection",
-   "result": "2026-11-18 -> 2026-11-20",
-   "tries": 1,
-   "type": "ADV"
-  },
   "https://nsearchives.nseindia.com/corporate/ADV_INE1C2101020_22DEC2026.pdf": {
    "done": true,
    "first": "2026-12-22",
@@ -317,14 +309,6 @@
    "first": "2026-12-21",
    "name": "Svatantra Microfin",
    "result": "2026-12-16 -> 2026-12-18 Rs 110",
-   "tries": 1,
-   "type": "PROSP"
-  },
-  "https://nsearchives.nseindia.com/corporate/FP_INE03K401026_25NOV2026.pdf": {
-   "done": true,
-   "first": "2026-11-25",
-   "name": "Mahanadi Coalfields",
-   "result": "2026-11-19 -> 2026-11-23 Rs 136",
    "tries": 1,
    "type": "PROSP"
   },
