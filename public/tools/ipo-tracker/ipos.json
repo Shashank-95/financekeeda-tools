@@ -24,9 +24,10 @@
    "kind": "Mainboard",
    "open": "2026-12-22",
    "close": "2026-12-24",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html",
-   "filed": "2026-12-16"
+   "filed": "2026-12-16",
+   "price": 136.0
   },
   {
    "name": "Supreet Chemicals",
@@ -42,9 +43,10 @@
    "kind": "Mainboard",
    "open": "2026-12-22",
    "close": "2026-12-24",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limite-rhp_106311.html",
-   "filed": "2026-12-16"
+   "filed": "2026-12-16",
+   "price": 98.0
   },
   {
    "name": "Anjali LabTech",
@@ -55,6 +57,15 @@
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/anjali-labtech-limited-rhp_106285.html",
    "filed": "2026-12-15",
    "price": 539.0
+  },
+  {
+   "name": "Apar Advertisers",
+   "kind": "BSE SME",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "stage": "rhp",
+   "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/apar-advertisers-limited-prospectus_106499.html",
+   "filed": "2026-12-23"
   },
   {
    "name": "APPL Containers",
