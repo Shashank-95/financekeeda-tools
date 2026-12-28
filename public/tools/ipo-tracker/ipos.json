@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "ipos": [
   {
    "name": "Oswal Cables",
@@ -345,16 +345,6 @@
    "doc": "https://www.sebi.gov.in/filings/public-issues/oct-2026/sfc-environmental-technologies-ltd-rhp_105380.html",
    "filed": "2026-10-22",
    "price": 330.0
-  },
-  {
-   "name": "EAAA India Alternatives",
-   "kind": "Mainboard",
-   "open": "2026-10-26",
-   "close": "2026-10-28",
-   "stage": "final",
-   "doc": "https://nsearchives.nseindia.com/corporate/FP_INE528L01027_29OCT2026.pdf",
-   "filed": "2026-10-29",
-   "price": 1665.0
   }
  ]
 }
