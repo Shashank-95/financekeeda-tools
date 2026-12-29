@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "ipos": [
   {
    "name": "Oswal Cables",
@@ -336,26 +336,6 @@
    "doc": "https://nsearchives.nseindia.com/corporate/FP_INE2IXO01012_02NOV2026.pdf",
    "filed": "2026-11-02",
    "price": 162.0
-  },
-  {
-   "name": "BLS Polymers",
-   "kind": "Mainboard",
-   "open": "2026-10-27",
-   "close": "2026-10-29",
-   "stage": "final",
-   "doc": "https://www.sebi.gov.in/filings/public-issues/oct-2026/bls-polymers-limited-rhp_105327.html",
-   "filed": "2026-10-19",
-   "price": 150.0
-  },
-  {
-   "name": "SFC Environmental…",
-   "kind": "Mainboard",
-   "open": "2026-10-27",
-   "close": "2026-10-29",
-   "stage": "final",
-   "doc": "https://www.sebi.gov.in/filings/public-issues/oct-2026/sfc-environmental-technologies-ltd-rhp_105380.html",
-   "filed": "2026-10-22",
-   "price": 330.0
   }
  ]
 }
