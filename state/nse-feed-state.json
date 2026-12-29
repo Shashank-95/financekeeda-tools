@@ -328,6 +328,22 @@
    "tries": 1,
    "type": "PROSP"
   },
+  "https://nsearchives.nseindia.com/corporate/FP_INE0H1W01021_29DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-29",
+   "name": "Sagar Defence Engineering",
+   "result": "2026-12-22 -> 2026-12-24 Rs 98",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE0LDS01021_29DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-29",
+   "name": "Supreet Chemicals",
+   "result": "2026-12-22 -> 2026-12-24 Rs 142",
+   "tries": 1,
+   "type": "PROSP"
+  },
   "https://nsearchives.nseindia.com/corporate/FP_INE0PF101013_16DEC2026.pdf": {
    "done": true,
    "first": "2026-12-16",
@@ -397,6 +413,14 @@
    "first": "2026-12-23",
    "name": "APPL Containers",
    "result": "2026-12-17 -> 2026-12-21 Rs 819",
+   "tries": 1,
+   "type": "PROSP"
+  },
+  "https://nsearchives.nseindia.com/corporate/FP_INE1L6W01015_29DEC2026.pdf": {
+   "done": true,
+   "first": "2026-12-29",
+   "name": "Krishna Buildspace",
+   "result": "2026-12-22 -> 2026-12-24 Rs 136",
    "tries": 1,
    "type": "PROSP"
   },

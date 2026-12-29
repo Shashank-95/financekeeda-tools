@@ -34,9 +34,10 @@
    "kind": "Mainboard",
    "open": "2026-12-22",
    "close": "2026-12-24",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
-   "filed": "2026-12-16"
+   "filed": "2026-12-16",
+   "price": 142.0
   },
   {
    "name": "Sagar Defence Engineering…",
