@@ -584,6 +584,14 @@
    "tries": 0,
    "type": "DP_DRHP"
   },
+  "https://nsearchives.nseindia.com/corporate/Registration_30122026052217_DRHPPanGulfTechnologiesLimited.pdf": {
+   "done": true,
+   "first": "2026-12-30",
+   "name": "Pan Gulf Technologies",
+   "result": "draft, no dates",
+   "tries": 0,
+   "type": "DP_DRHP"
+  },
   "https://nsearchives.nseindia.com/corporate/UDRHP_Chandan.zip": {
    "done": true,
    "first": "2026-12-17",
