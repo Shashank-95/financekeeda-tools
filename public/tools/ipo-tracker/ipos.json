@@ -16,9 +16,10 @@
    "kind": "Mainboard",
    "open": "2026-12-28",
    "close": "2026-12-30",
-   "stage": "rhp",
+   "stage": "final",
    "doc": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html",
-   "filed": "2026-12-23"
+   "filed": "2026-12-23",
+   "price": 57.0
   },
   {
    "name": "Transline Technologies",
