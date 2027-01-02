@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "ipos": [
   {
    "name": "Oswal Cables",
@@ -329,16 +329,6 @@
    "doc": "https://www.sebi.gov.in/filings/public-issues/nov-2026/crystal-crop-protection-limited-rhp_105734.html",
    "filed": "2026-11-12",
    "price": 272.0
-  },
-  {
-   "name": "Bombay Coated and Special…",
-   "kind": "Mainboard",
-   "open": "2026-10-29",
-   "close": "2026-11-02",
-   "stage": "final",
-   "doc": "https://www.sebi.gov.in/filings/public-issues/oct-2026/bombay-coated-and-special-steels-limited-rhp_105447.html",
-   "filed": "2026-10-21",
-   "price": 82.0
   }
  ]
 }
